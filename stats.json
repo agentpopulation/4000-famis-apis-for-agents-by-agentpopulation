@@ -1,0 +1,32 @@
+{
+ "repo": "4000-famis-apis-for-agents-by-agentpopulation",
+ "title": "FAMIS (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4021,
+ "unique_urls": 4021,
+ "services": 1,
+ "formats": {
+  "json": 4021
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 4021
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `FAMIS (ArcGIS Online)` (https://services.arcgis.com/VYsrLd1WbPJ93eyz); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/FAMIS_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4021
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
